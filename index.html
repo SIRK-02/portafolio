@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cristian Chucuya | Portafolio</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <span class="logo">SIRK-02.dev</span>
+  <ul class="nav-links">
+    <li><a href="#about">sobre mí</a></li>
+    <li><a href="#github">repositorios</a></li>
+    <li><a href="#projects">proyectos</a></li>
+    <li><a href="#cv">currículum</a></li>
+    <li><a href="#extras">idiomas</a></li>
+    <li><a href="#contact">contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="prompt-line"><span>cristian@portafolio</span>:~$ mostrar_perfil</div>
+  <span class="hero-tag">Estudiante Ing. Software con I.A. &nbsp;·&nbsp; SENATI &nbsp;·&nbsp; 5º semestre &nbsp;·&nbsp; Tacna, Perú</span>
+  <h1>
+    <span class="hi">// hola, soy</span>
+    <span class="name">Cristian</span>
+    <span class="lastname">Chucuya<span class="cursor"></span></span>
+  </h1>
+  <p class="hero-desc">
+    Desarrollador en formación con experiencia en Python, Android (Kotlin) y bases de datos.
+    Construyo aplicaciones funcionales y sigo aprendiendo cada día como ingeniero de software.
+  </p>
+  <div class="hero-ctas">
+    <a href="#projects" class="btn btn-primary">ver proyectos</a>
+    <a href="https://github.com/SIRK-02" target="_blank" class="btn btn-outline">repositorios</a>
+    <a href="#contact" class="btn btn-outline">contacto</a>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section id="about">
+  <div class="section-label">sobre mí</div>
+  <h2 class="section-title">quién soy</h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>Soy estudiante de Ingeniería de Software con I.A. en 5º semestre en SENATI, enfocado en desarrollo de aplicaciones móviles Android y programación backend.</p>
+      <p>He trabajado en proyectos académicos en equipo aplicando Android Studio (Kotlin), MySQL, SQLite y Python con resultados concretos.</p>
+      <p>Actualmente consolidando habilidades y buscando mi primera experiencia profesional en tecnología.</p>
+    </div>
+    <div>
+      <div class="skills-title">// tecnologías</div>
+      <div class="skill-row"><span class="skill-name">Python</span><div class="skill-track"><div class="skill-fill" style="width:65%"></div></div><span class="skill-pct">65%</span></div>
+      <div class="skill-row"><span class="skill-name">Kotlin / Android</span><div class="skill-track"><div class="skill-fill" style="width:55%"></div></div><span class="skill-pct">55%</span></div>
+      <div class="skill-row"><span class="skill-name">Java</span><div class="skill-track"><div class="skill-fill" style="width:40%"></div></div><span class="skill-pct">40%</span></div>
+      <div class="skill-row"><span class="skill-name">MySQL / SQLite</span><div class="skill-track"><div class="skill-fill" style="width:55%"></div></div><span class="skill-pct">55%</span></div>
+      <div class="skill-row"><span class="skill-name">HTML / CSS</span><div class="skill-track"><div class="skill-fill" style="width:45%"></div></div><span class="skill-pct">45%</span></div>
+      <div class="skill-row"><span class="skill-name">PHP</span><div class="skill-track"><div class="skill-fill" style="width:25%"></div></div><span class="skill-pct">25%</span></div>
+      <div class="skill-row"><span class="skill-name">Git / GitHub</span><div class="skill-track"><div class="skill-fill" style="width:50%"></div></div><span class="skill-pct">50%</span></div>
+      <div class="skill-row"><span class="skill-name">Oracle Apex</span><div class="skill-track"><div class="skill-fill" style="width:18%"></div></div><span class="skill-pct">18%</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REPOSITORIOS -->
+<section id="github">
+  <div class="section-label">repositorios</div>
+  <h2 class="section-title">mis repositorios</h2>
+  <div class="gh-row">
+    <span class="gh-prompt">$ github.com/</span>
+    <input class="gh-input" id="gh-user" type="text" value="SIRK-02" placeholder="usuario">
+    <button class="btn btn-primary" onclick="cargarRepos()">cargar repos</button>
+  </div>
+  <div id="repos-container"><p style="color:#666;font-size:0.82rem;">Cargando repositorios...</p></div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="projects">
+  <div class="section-label">proyectos</div>
+  <h2 class="section-title">lo que he construido</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-number">proyecto_01</span>
+        <span class="project-badge">equipo</span>
+      </div>
+      <h3 class="project-title">Sistema de Inventario — Motos</h3>
+      <p class="project-desc">App Android para gestión de inventario de una empresa de venta de motos. CRUD completo con escaneo por QR para búsqueda de productos por ID.</p>
+      <div class="project-role">CRUD completo, escaneo por QR para búsqueda de productos por ID, conexión de botones (buscar, eliminar, actualizar) y listado dinámico</div>
+      <div class="project-tags">
+        <span class="tag">Android Studio</span><span class="tag">Kotlin</span><span class="tag">SQLite</span><span class="tag">CRUD</span><span class="tag">QR</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-number">proyecto_02</span>
+        <span class="project-badge">académico</span>
+      </div>
+      <h3 class="project-title">Prácticas Android — Seminarios</h3>
+      <p class="project-desc">Serie de prácticas de desarrollo Android aplicando fundamentos de Kotlin, consumo de APIs REST y manejo de bases de datos locales.</p>
+      <div class="project-role">Seminario_Practica02 · Seminario_Practica03 · API_TAREA_03</div>
+      <div class="project-tags">
+        <span class="tag">Kotlin</span><span class="tag">Android</span><span class="tag">API REST</span><span class="tag">SQL</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CURRÍCULUM -->
+<section id="cv">
+  <div class="section-label">currículum</div>
+  <h2 class="section-title">mi trayectoria</h2>
+  <div class="cv-grid">
+    <div>
+      <div class="cv-block">
+        <div class="cv-subtitle">educación</div>
+        <div class="cv-item">
+          <div class="cv-role">Ingeniería de Software con I.A.</div>
+          <div class="cv-place">Instituto SENATI · Tacna, Perú</div>
+          <div class="cv-date">2024 — Presente &nbsp;·&nbsp; 5º semestre &nbsp;·&nbsp; Duración: 3 años</div>
+          <div class="cv-desc">Desarrollo de software, inteligencia artificial, bases de datos, POO, redes y sistemas operativos.</div>
+          <span class="cv-note">en curso</span>
+        </div>
+      </div>
+      <div class="cv-block">
+        <div class="cv-subtitle">habilidades blandas</div>
+        <div class="cv-item">
+          <div class="cv-role">Trabajo en equipo</div>
+          <div class="cv-desc">2 proyectos grupales con roles técnicos definidos y entregables concretos.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-role">Aprendizaje autónomo</div>
+          <div class="cv-desc">Adopción independiente de Kotlin y Android Studio durante el curso.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-role">Idiomas</div>
+          <div class="cv-desc">Español (nativo) · Inglés B2 Intermedio-avanzado — Instituto CEID · <em style="color:#ff8c00;font-style:normal;">certificación pendiente</em></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="cv-block">
+        <div class="cv-subtitle">experiencia técnica</div>
+        <div class="cv-item">
+          <div class="cv-role">Desarrollo Android — Inventario Motos</div>
+          <div class="cv-place">Proyecto académico en equipo</div>
+          <div class="cv-date">2026</div>
+          <div class="cv-desc">CRUD completo, activity de inventario con búsqueda por filtro y QR, conexión funcional de controles de interfaz.</div>
+        </div>
+      </div>
+      <div class="cv-block">
+        <div class="cv-subtitle">próximos pasos</div>
+        <div class="cv-item">
+          <div class="cv-role">Full Stack Developer · Software</div>
+          <div class="cv-desc">Arquitecturas Android (MVVM) · PHP y web full stack.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:2rem;text-align:center;">
+    <a href="mi-cv.pdf" download class="btn btn-primary">descargar currículum</a>
+  </div>
+</section>
+
+<!-- IDIOMAS E INTERESES -->
+<section id="extras">
+  <div class="section-label">idiomas &amp; intereses</div>
+  <h2 class="section-title">más sobre mí</h2>
+  <div class="cv-grid">
+    <div>
+      <div class="cv-block">
+        <div class="cv-subtitle">idiomas</div>
+        <div class="cv-item">
+          <div class="cv-role">Español</div>
+          <div class="cv-place">Nativo</div>
+          <div class="cv-desc">Lengua materna.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-role">Inglés — B2 Intermedio-avanzado</div>
+          <div class="cv-place">Instituto CEID · Tacna</div>
+          <div class="cv-desc">Comprensión lectora de documentación técnica, tutoriales y recursos en inglés.</div>
+          <span class="cv-note">certificación pendiente</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="cv-block">
+        <div class="cv-subtitle">intereses técnicos</div>
+        <div class="cv-item">
+          <div class="cv-role">Diseño UI/UX &amp; Desarrollo Web</div>
+          <div class="cv-desc">Exploración activa de tendencias en diseño de interfaces, layouts modernos y buenas prácticas de experiencia de usuario.</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-role">Análisis de proyectos open source</div>
+          <div class="cv-desc">Revisión de portafolios de otros desarrolladores y repositorios públicos como fuente de aprendizaje y referencia técnica.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contact">
+  <div class="section-label">contacto</div>
+  <h2 class="section-title">contáctame</h2>
+  <div class="contact-inner">
+    <p style="color:#666;font-size:0.82rem;">Buscando mi primera experiencia profesional. Abierto a prácticas y colaboraciones.</p>
+    <div class="terminal-box">
+      <div class="t-line"><span class="prompt">cristian@portafolio</span>:~$ <span class="cmd">mostrar correo</span></div>
+      <div class="t-line"><span class="out"><i class="fa-regular fa-envelope" style="color:#ff8c00;margin-right:8px;"></i><a href="mailto:condoricristian866@gmail.com" class="link">condoricristian866@gmail.com</a></span></div>
+      <div class="t-line" style="margin-top:0.75rem;"><span class="prompt">cristian@portafolio</span>:~$ <span class="cmd">abrir github</span></div>
+      <div class="t-line"><span class="out"><i class="fa-brands fa-github" style="color:#ff8c00;margin-right:8px;"></i><a href="https://github.com/SIRK-02" target="_blank" class="link">github.com/SIRK-02</a></span></div>
+      <div class="t-line" style="margin-top:0.75rem;"><span class="prompt">cristian@portafolio</span>:~$ <span class="cmd">abrir linkedin</span></div>
+      <div class="t-line"><span class="out"><i class="fa-brands fa-linkedin" style="color:#ff8c00;margin-right:8px;"></i><span style="color:#444;">// próximamente...</span></span></div>
+      <div class="t-line" style="margin-top:0.75rem;"><span class="prompt">cristian@portafolio</span>:~$ <span class="cursor"></span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Cristian Chucuya &nbsp;·&nbsp; <span>SIRK-02</span> &nbsp;·&nbsp; Tacna, Perú &nbsp;·&nbsp; 2026</p>
+</footer>
+
+<script>
+const langColors = { Kotlin:'#A97BFF', JavaScript:'#f1e05a', Python:'#4B8BBE', TypeScript:'#2b7489', HTML:'#e34c26', CSS:'#563d7c', Java:'#b07219' };
+
+async function cargarRepos() {
+  const user = document.getElementById('gh-user').value.trim();
+  const container = document.getElementById('repos-container');
+  if (!user) return;
+  container.innerHTML = '<p style="color:#666;font-size:0.82rem;">$ cargando repositorios de github.com/' + user + '...</p>';
+  try {
+    const res = await fetch('https://api.github.com/users/' + user + '/repos?sort=updated&per_page=9');
+    if (!res.ok) throw new Error('usuario no encontrado');
+    const repos = await res.json();
+    if (!repos.length) { container.innerHTML = '<p style="color:#666;font-size:0.82rem;">// sin repositorios públicos.</p>'; return; }
+    container.innerHTML = '<div class="repos-grid">' + repos.map(r => `
+      <a class="repo-card" href="${r.html_url}" target="_blank">
+        <div class="repo-name">${r.name}</div>
+        <div class="repo-desc">${r.description || '// sin descripción'}</div>
+        <div class="repo-meta">
+          ${r.language ? `<span style="color:${langColors[r.language] || '#888'}">● ${r.language}</span>` : ''}
+          <span>★ ${r.stargazers_count}</span>
+          <span>⑂ ${r.forks_count}</span>
+        </div>
+      </a>`).join('') + '</div>';
+  } catch(e) {
+    container.innerHTML = '<p style="color:#ff6b6b;font-size:0.82rem;">// error: ' + e.message + '</p>';
+  }
+}
+
+window.addEventListener('load', cargarRepos);
+document.getElementById('gh-user').addEventListener('keydown', e => { if (e.key === 'Enter') cargarRepos(); });
+</script>
+</body>
+</html>
